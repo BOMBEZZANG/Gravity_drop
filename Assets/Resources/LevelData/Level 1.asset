@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d0f91a2ed75ee74ca7f59826785a491, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: 
+  levelId: 0
+  levelName: Level 1
+  difficulty: 0
+  ballSpawnPosition: {x: 0, y: 0}
+  obstacles:
+  - id: obstacle_0
+    position: {x: 0, y: 0}
+    initialRotation: 0
+    currentRotation: 0
+    type: 0
+    size: {x: 1, y: 0.3}
+    isRotatable: 0
+    rotationLimit: 0
+  targetZone:
+    position: {x: 0, y: 0}
+    size: {x: 1, y: 1}
+    successDelay: 0.5
+    zoneColor: {r: 0, g: 1, b: 0, a: 1}
+  bounds:
+    leftBound: -5
+    rightBound: 5
+    topBound: 10
+    bottomBound: -10
+  timeLimit: -1
+  parRotations: 3
+  gravity: -9.81
+  backgroundColor: {r: 0.17, g: 0.24, b: 0.31, a: 1}
+  backgroundSprite: {fileID: 0}
+  backgroundMusic: {fileID: 0}
+  musicVolume: 0.5
